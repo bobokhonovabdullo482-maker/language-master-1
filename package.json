@@ -1,0 +1,14 @@
+{
+  "name": "omuzish-tj",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "node scripts/check-data.mjs",
+    "test": "node scripts/test-learning.mjs"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.0.0"
+  }
+}

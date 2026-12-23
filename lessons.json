@@ -1,0 +1,2436 @@
+{
+  "en": [
+    {
+      "id": "en-a1-01",
+      "level": "A0",
+      "title": "To be: am / is / are",
+      "desc": "Феъли будан дар замони ҳозира",
+      "rule": "I am, he/she/it is, you/we/they are. Барои инкор not илова мешавад; барои савол феъл ба аввали ҷумла меояд.",
+      "examples": [
+        {
+          "x": "I am a student.",
+          "y": "Ман донишҷӯ ҳастам."
+        },
+        {
+          "x": "She is happy.",
+          "y": "Ӯ хушҳол аст."
+        },
+        {
+          "x": "Are you ready?",
+          "y": "Оё ту тайёр ҳастӣ?"
+        }
+      ],
+      "quiz": {
+        "q": "Choose the correct form: They ___ at home.",
+        "opts": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "a": 2,
+        "why": "Бо they шакли are истифода мешавад."
+      }
+    },
+    {
+      "id": "en-a1-02",
+      "level": "A1",
+      "title": "There is / There are",
+      "desc": "Гуфтан, ки чизе дар ҷое мавҷуд аст",
+      "rule": "There is барои як чиз ва There are барои ду ё зиёда чиз истифода мешавад.",
+      "examples": [
+        {
+          "x": "There is a book on the table.",
+          "y": "Дар болои миз як китоб ҳаст."
+        },
+        {
+          "x": "There are three apples.",
+          "y": "Се себ ҳаст."
+        }
+      ],
+      "quiz": {
+        "q": "___ two windows in the room.",
+        "opts": [
+          "There is",
+          "There are",
+          "It is",
+          "They is"
+        ],
+        "a": 1,
+        "why": "Two windows ҷамъ аст; There are истифода мешавад."
+      }
+    },
+    {
+      "id": "en-a1-03",
+      "level": "A1",
+      "title": "Present Simple",
+      "desc": "Одатҳо ва корҳои такроршаванда",
+      "rule": "I/you/we/they + феъли асосӣ. He/she/it + феъл бо -s ё -es. Барои инкор do not / does not истифода мешавад.",
+      "examples": [
+        {
+          "x": "I work every day.",
+          "y": "Ман ҳар рӯз кор мекунам."
+        },
+        {
+          "x": "He studies English.",
+          "y": "Ӯ англисӣ меомӯзад."
+        }
+      ],
+      "quiz": {
+        "q": "She ___ to school every day.",
+        "opts": [
+          "go",
+          "goes",
+          "going",
+          "gone"
+        ],
+        "a": 1,
+        "why": "Бо she дар Present Simple феъл goes мешавад."
+      }
+    },
+    {
+      "id": "en-a1-04",
+      "level": "A1",
+      "title": "Articles: a / an / the",
+      "desc": "Артиклҳо пеш аз исм",
+      "rule": "a пеш аз овози ҳамсадо, an пеш аз овози садонок ва the барои чизи муайян истифода мешавад.",
+      "examples": [
+        {
+          "x": "a book",
+          "y": "як китоб"
+        },
+        {
+          "x": "an apple",
+          "y": "як себ"
+        },
+        {
+          "x": "the sun",
+          "y": "офтоб"
+        }
+      ],
+      "quiz": {
+        "q": "Choose: ___ orange.",
+        "opts": [
+          "a",
+          "an",
+          "the only",
+          "no word"
+        ],
+        "a": 1,
+        "why": "Orange бо овози садонок оғоз мешавад, бинобар ин an."
+      }
+    },
+    {
+      "id": "en-a2-05",
+      "level": "A2",
+      "title": "Past Simple",
+      "desc": "Амали анҷомёфта дар гузашта",
+      "rule": "Феълҳои дуруст -ed мегиранд; феълҳои нодуруст шакли махсус доранд. Савол ва инкор бо did сохта мешавад.",
+      "examples": [
+        {
+          "x": "I visited my friend yesterday.",
+          "y": "Ман дирӯз ба аёдати дӯстам рафтам."
+        },
+        {
+          "x": "Did you see it?",
+          "y": "Оё ту онро дидӣ?"
+        }
+      ],
+      "quiz": {
+        "q": "Yesterday we ___ a film.",
+        "opts": [
+          "watch",
+          "watched",
+          "watching",
+          "watches"
+        ],
+        "a": 1,
+        "why": "Yesterday замони гузаштаро нишон медиҳад; watched."
+      }
+    },
+    {
+      "id": "en-a2-06",
+      "level": "A2",
+      "title": "Comparatives",
+      "desc": "Муқоисаи ду чиз",
+      "rule": "Бисёр сифатҳои кӯтоҳ -er мегиранд; сифатҳои дароз бо more меоянд.",
+      "examples": [
+        {
+          "x": "This car is faster.",
+          "y": "Ин мошин тезтар аст."
+        },
+        {
+          "x": "This book is more interesting.",
+          "y": "Ин китоб ҷолибтар аст."
+        }
+      ],
+      "quiz": {
+        "q": "What is the comparative of small?",
+        "opts": [
+          "more small",
+          "smaller",
+          "smallest",
+          "smallly"
+        ],
+        "a": 1,
+        "why": "Small сифатест, ки бо -er шакли муқоисавӣ месозад."
+      }
+    },
+    {
+      "id": "en-b1-07",
+      "level": "B1",
+      "title": "Present Perfect",
+      "desc": "Таҷриба ва натиҷаи алоқаманд бо ҳозира",
+      "rule": "have/has + past participle. Барои таҷриба, натиҷа ё амали то ҳозир идомаёфта истифода мешавад.",
+      "examples": [
+        {
+          "x": "I have finished my work.",
+          "y": "Ман корамро анҷом додаам."
+        },
+        {
+          "x": "She has lived here for two years.",
+          "y": "Ӯ ду сол боз дар ин ҷо зиндагӣ мекунад."
+        }
+      ],
+      "quiz": {
+        "q": "He ___ already eaten.",
+        "opts": [
+          "have",
+          "has",
+          "is",
+          "was"
+        ],
+        "a": 1,
+        "why": "Бо he шакли has истифода мешавад."
+      }
+    },
+    {
+      "id": "en-a0-02",
+      "level": "A0",
+      "title": "Subject pronouns",
+      "desc": "Ҷонишинҳои шахсӣ",
+      "rule": "I, you, he, she, it, we, they пеш аз феъл меоянд ва ҷойи номи шахс ё чизро мегиранд.",
+      "examples": [
+        {
+          "x": "I",
+          "y": " "
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "___ am a student.",
+        "opts": [
+          "I",
+          "He",
+          "They",
+          "We"
+        ],
+        "a": 0,
+        "why": "Бо am танҳо I истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "My sister is here. ___ is happy.",
+          "opts": [
+            "He",
+            "She",
+            "They",
+            "We"
+          ],
+          "a": 1,
+          "why": "She барои як шахси зан истифода мешавад."
+        },
+        {
+          "q": "___ are friends.",
+          "opts": [
+            "We",
+            "It",
+            "She",
+            "I"
+          ],
+          "a": 0,
+          "why": "Бо are ҷонишини We мувофиқ аст."
+        }
+      ]
+    },
+    {
+      "id": "en-a0-03",
+      "level": "A0",
+      "title": "Basic English word order",
+      "desc": "Тартиби асосии калимаҳо",
+      "rule": "Дар ҷумлаи одии англисӣ тартиби маъмул Subject + Verb + Object (мубтадо + феъл + пуркунанда) мебошад.",
+      "examples": [
+        {
+          "x": "S",
+          "y": "h"
+        },
+        {
+          "x": "W",
+          "y": "e"
+        }
+      ],
+      "quiz": {
+        "q": "Choose the correct sentence.",
+        "opts": [
+          "She likes music.",
+          "Likes she music.",
+          "Music she likes.",
+          "She music likes."
+        ],
+        "a": 0,
+        "why": "Тартиби дуруст Subject + Verb + Object аст."
+      },
+      "examQuestions": [
+        {
+          "q": "What is the usual basic English word order?",
+          "opts": [
+            "SVO",
+            "OVS",
+            "VSO",
+            "OSV"
+          ],
+          "a": 0,
+          "why": "Тартиби асосӣ SVO мебошад."
+        },
+        {
+          "q": "Choose the correct order.",
+          "opts": [
+            "They play tennis.",
+            "Play they tennis.",
+            "Tennis play they.",
+            "They tennis play."
+          ],
+          "a": 0,
+          "why": "Мубтадо They пеш аз феъли play меояд."
+        }
+      ]
+    },
+    {
+      "id": "en-a0-04",
+      "level": "A0",
+      "title": "This / that / these / those",
+      "desc": "Ишора ба ашё",
+      "rule": "This барои як чиз наздик, that барои як чиз дур, these барои чанд чиз наздик ва those барои чанд чиз дур аст.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "___ books are new.",
+        "opts": [
+          "This",
+          "That",
+          "These",
+          "It"
+        ],
+        "a": 2,
+        "why": "Books ҷамъ аст ва барои ашёи наздик these истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "___ is my phone here.",
+          "opts": [
+            "This",
+            "Those",
+            "These",
+            "They"
+          ],
+          "a": 0,
+          "why": "Here наздик буданро нишон медиҳад; this барои як чиз аст."
+        },
+        {
+          "q": "Which word refers to one thing far away?",
+          "opts": [
+            "This",
+            "That",
+            "These",
+            "Those"
+          ],
+          "a": 1,
+          "why": "That барои як чизи дур истифода мешавад."
+        }
+      ]
+    },
+    {
+      "id": "en-a0-05",
+      "level": "A0",
+      "title": "Possessive adjectives",
+      "desc": "Сифатҳои соҳибӣ",
+      "rule": "My, your, his, her, its, our, their пеш аз исм меоянд ва соҳиби чизро нишон медиҳанд.",
+      "examples": [
+        {
+          "x": "H",
+          "y": "e"
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "Anna has a cat. ___ cat is black.",
+        "opts": [
+          "Her",
+          "His",
+          "Their",
+          "Our"
+        ],
+        "a": 0,
+        "why": "Anna зан аст; сифати соҳибии мувофиқ her мебошад."
+      },
+      "examQuestions": [
+        {
+          "q": "This is ___ house. (we)",
+          "opts": [
+            "our",
+            "their",
+            "his",
+            "my"
+          ],
+          "a": 0,
+          "why": "Барои we шакли соҳибӣ our аст."
+        },
+        {
+          "q": "They love ___ teacher.",
+          "opts": [
+            "his",
+            "her",
+            "their",
+            "our"
+          ],
+          "a": 2,
+          "why": "Барои they шакли соҳибӣ their аст."
+        }
+      ]
+    },
+    {
+      "id": "en-a0-06",
+      "level": "A0",
+      "title": "Plural nouns",
+      "desc": "Шакли ҷамъи исмҳо",
+      "rule": "Бисёр исмҳо -s мегиранд; баъзеҳо -es мегиранд. Исмҳои истисноӣ шакли махсус доранд: child → children, man → men.",
+      "examples": [
+        {
+          "x": "o",
+          "y": "n"
+        },
+        {
+          "x": "o",
+          "y": "n"
+        }
+      ],
+      "quiz": {
+        "q": "What is the plural of “box”?",
+        "opts": [
+          "boxs",
+          "boxes",
+          "boxies",
+          "boxen"
+        ],
+        "a": 1,
+        "why": "Ба калимаи box барои ҷамъ -es илова мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "One child, two ___.",
+          "opts": [
+            "childs",
+            "children",
+            "childes",
+            "childrens"
+          ],
+          "a": 1,
+          "why": "Children шакли истисноии ҷамъи child аст."
+        },
+        {
+          "q": "What is the plural of “city”?",
+          "opts": [
+            "citys",
+            "cities",
+            "cityes",
+            "citis"
+          ],
+          "a": 1,
+          "why": "Ҳамсадо + y ба ies табдил меёбад: cities."
+        }
+      ]
+    },
+    {
+      "id": "en-a1-08",
+      "level": "A1",
+      "title": "Present Continuous",
+      "desc": "Замони ҳозираи давомдор",
+      "rule": "am/is/are + verb-ing барои амале, ки ҳоло рӯй дода истодааст, истифода мешавад.",
+      "examples": [
+        {
+          "x": "I",
+          "y": " "
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "Look! He ___ running.",
+        "opts": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "a": 0,
+        "why": "Бо he шакли is истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "I ___ studying now.",
+          "opts": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "a": 0,
+          "why": "Сохтори I am + verb-ing аст."
+        },
+        {
+          "q": "They are ___ TV.",
+          "opts": [
+            "watch",
+            "watches",
+            "watching",
+            "watched"
+          ],
+          "a": 2,
+          "why": "Баъди are феъл бо -ing меояд."
+        }
+      ]
+    },
+    {
+      "id": "en-a1-09",
+      "level": "A1",
+      "title": "Can / cannot",
+      "desc": "Қобилият ва иҷозат",
+      "rule": "Can + феъли асосӣ қобилият ё иҷозатро ифода мекунад. Cannot ё can’t маънои натавонистан ё манъ буданро дорад.",
+      "examples": [
+        {
+          "x": "S",
+          "y": "h"
+        },
+        {
+          "x": "Y",
+          "y": "o"
+        }
+      ],
+      "quiz": {
+        "q": "She ___ swim very well.",
+        "opts": [
+          "can",
+          "cans",
+          "is can",
+          "canning"
+        ],
+        "a": 0,
+        "why": "Баъди can феъл дар шакли асосӣ меояд."
+      },
+      "examQuestions": [
+        {
+          "q": "You ___ park here. It is forbidden.",
+          "opts": [
+            "can",
+            "can’t",
+            "are",
+            "have"
+          ],
+          "a": 1,
+          "why": "Манъ будани амал бо can’t ифода мешавад."
+        },
+        {
+          "q": "___ I open the window?",
+          "opts": [
+            "Do",
+            "Am",
+            "Can",
+            "Have"
+          ],
+          "a": 2,
+          "why": "Can барои пурсидани иҷозат истифода мешавад."
+        }
+      ]
+    },
+    {
+      "id": "en-a1-10",
+      "level": "A1",
+      "title": "Prepositions of place",
+      "desc": "Пешояндҳои ҷой",
+      "rule": "In — дар дохили чиз, on — рӯйи сатҳ ва under — дар зери чизро нишон медиҳад.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "The book is ___ the table.",
+        "opts": [
+          "on",
+          "at",
+          "between",
+          "from"
+        ],
+        "a": 0,
+        "why": "Китоб рӯйи миз аст; on истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "The cat is ___ the box.",
+          "opts": [
+            "in",
+            "at",
+            "from",
+            "to"
+          ],
+          "a": 0,
+          "why": "Агар гурба дар дохили қуттӣ бошад, in дуруст аст."
+        },
+        {
+          "q": "The picture is ___ the wall.",
+          "opts": [
+            "under",
+            "on",
+            "between",
+            "into"
+          ],
+          "a": 1,
+          "why": "Акс ба рӯйи девор овезон аст; on истифода мешавад."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-07",
+      "level": "A2",
+      "title": "Adverbs of frequency",
+      "desc": "Зарфҳои басомад",
+      "rule": "Always, usually, often, sometimes, rarely, never басомадро нишон медиҳанд. Одатан пеш аз феъли асосӣ ва баъди феъли to be меоянд.",
+      "examples": [
+        {
+          "x": "I",
+          "y": " "
+        },
+        {
+          "x": "S",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "I ___ go to bed at 10.",
+        "opts": [
+          "usually",
+          "yesterday",
+          "tomorrow",
+          "now"
+        ],
+        "a": 0,
+        "why": "Usually басомади одатро нишон медиҳад."
+      },
+      "examQuestions": [
+        {
+          "q": "Which adverb means 100% of the time?",
+          "opts": [
+            "Never",
+            "Sometimes",
+            "Always",
+            "Rarely"
+          ],
+          "a": 2,
+          "why": "Always маънои ҳамеша дорад."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "opts": [
+            "He never is late.",
+            "He is never late.",
+            "Never he late is.",
+            "He late never is."
+          ],
+          "a": 1,
+          "why": "Зарф баъди феъли to be меояд."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-08",
+      "level": "A2",
+      "title": "Countable and uncountable nouns",
+      "desc": "Исмҳои шуморишаванда ва ношуморишаванда",
+      "rule": "Countable nouns шумурда мешаванд ва шакли ҷамъ доранд. Uncountable nouns одатан бо рақам мустақим шумурда намешаванд: water, rice, information.",
+      "examples": [
+        {
+          "x": "t",
+          "y": "h"
+        },
+        {
+          "x": "s",
+          "y": "o"
+        }
+      ],
+      "quiz": {
+        "q": "Choose the correct word: How ___ apples do you need?",
+        "opts": [
+          "much",
+          "many",
+          "little",
+          "any"
+        ],
+        "a": 1,
+        "why": "Apples шуморишаванда ва ҷамъ аст; many истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "Which phrase is correct?",
+          "opts": [
+            "many water",
+            "much water",
+            "a water",
+            "three water"
+          ],
+          "a": 1,
+          "why": "Water ношуморишаванда аст; much water дуруст аст."
+        },
+        {
+          "q": "Which noun is usually uncountable?",
+          "opts": [
+            "chair",
+            "apple",
+            "information",
+            "student"
+          ],
+          "a": 2,
+          "why": "Information дар англисӣ ношуморишаванда аст."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-09",
+      "level": "A2",
+      "title": "Some / any / much / many",
+      "desc": "Миқдор ва муайянкунандаҳо",
+      "rule": "Some бештар дар ҷумлаҳои тасдиқӣ ва пешниҳодҳо, any дар савол ва инкор; much бо ношуморишаванда ва many бо шуморишавандаи ҷамъ меояд.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "A",
+          "y": "r"
+        }
+      ],
+      "quiz": {
+        "q": "There isn’t ___ milk.",
+        "opts": [
+          "some",
+          "any",
+          "many",
+          "few"
+        ],
+        "a": 1,
+        "why": "Дар ҷумлаи инкорӣ бо milk шакли any истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "Would you like ___ tea?",
+          "opts": [
+            "any",
+            "many",
+            "some",
+            "few"
+          ],
+          "a": 2,
+          "why": "Дар пешниҳоди боадабона some истифода мешавад."
+        },
+        {
+          "q": "How ___ money do you have?",
+          "opts": [
+            "many",
+            "much",
+            "few",
+            "several"
+          ],
+          "a": 1,
+          "why": "Money дар ин маъно ношуморишаванда аст; much дуруст аст."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-10",
+      "level": "A2",
+      "title": "Superlatives",
+      "desc": "Дараҷаи олӣ",
+      "rule": "Дараҷаи олии сифат бо -est ё most сохта мешавад; пеш аз он одатан the меояд. Баъзе шаклҳо истисноӣ ҳастанд: good → best.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "I",
+          "y": "t"
+        }
+      ],
+      "quiz": {
+        "q": "What is the superlative of “small”?",
+        "opts": [
+          "smaller",
+          "smallest",
+          "most small",
+          "smallly"
+        ],
+        "a": 1,
+        "why": "Шакли олӣ: the smallest."
+      },
+      "examQuestions": [
+        {
+          "q": "What is the superlative of “good”?",
+          "opts": [
+            "goodest",
+            "better",
+            "best",
+            "most good"
+          ],
+          "a": 2,
+          "why": "Good шакли истисноии best дорад."
+        },
+        {
+          "q": "Choose the correct phrase.",
+          "opts": [
+            "the most interesting",
+            "the interestinger",
+            "most interestingest",
+            "the more interesting"
+          ],
+          "a": 0,
+          "why": "Барои бисёр сифатҳои дароз most истифода мешавад."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-08",
+      "level": "B1",
+      "title": "Past Continuous",
+      "desc": "Замони гузаштаи давомдор",
+      "rule": "was/were + verb-ing барои амале, ки дар вақти муайяни гузашта идома дошт, истифода мешавад.",
+      "examples": [
+        {
+          "x": "I",
+          "y": " "
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "At 8 yesterday, I ___ dinner.",
+        "opts": [
+          "cooked",
+          "was cooking",
+          "am cooking",
+          "have cooked"
+        ],
+        "a": 1,
+        "why": "Амали дар як вақти мушаххаси гузашта давом дошт: was cooking."
+      },
+      "examQuestions": [
+        {
+          "q": "They ___ football when I arrived.",
+          "opts": [
+            "played",
+            "were playing",
+            "are playing",
+            "have played"
+          ],
+          "a": 1,
+          "why": "Бо they шакли were + verb-ing истифода мешавад."
+        },
+        {
+          "q": "While I ___ home, I saw an accident.",
+          "opts": [
+            "walk",
+            "was walking",
+            "am walking",
+            "have walked"
+          ],
+          "a": 1,
+          "why": "While амали давомдори гузаштаро нишон медиҳад."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-09",
+      "level": "B1",
+      "title": "Present Perfect vs Past Simple",
+      "desc": "Фарқи Present Perfect ва Past Simple",
+      "rule": "Past Simple бо вақти гузашта ва анҷомёфта (yesterday, last year) меояд. Present Perfect барои таҷриба ё натиҷаи вобаста ба ҳозира истифода мешавад.",
+      "examples": [
+        {
+          "x": "I",
+          "y": " "
+        },
+        {
+          "x": "I",
+          "y": " "
+        }
+      ],
+      "quiz": {
+        "q": "I ___ this film yesterday.",
+        "opts": [
+          "have seen",
+          "saw",
+          "see",
+          "had seen"
+        ],
+        "a": 1,
+        "why": "Yesterday вақти мушаххаси гузашта аст; Past Simple истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "She has never ___ sushi.",
+          "opts": [
+            "eat",
+            "ate",
+            "eaten",
+            "eating"
+          ],
+          "a": 2,
+          "why": "Present Perfect бо past participle сохта мешавад."
+        },
+        {
+          "q": "We ___ here since 2020.",
+          "opts": [
+            "live",
+            "lived",
+            "have lived",
+            "are live"
+          ],
+          "a": 2,
+          "why": "Since 2020 амали то ҳозир идомадоштаро нишон медиҳад."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-10",
+      "level": "B1",
+      "title": "Modal verbs: advice and obligation",
+      "desc": "Феълҳои модалӣ: маслиҳат ва ӯҳдадорӣ",
+      "rule": "Should барои маслиҳат, must барои зарурат ё қоидаи қатъӣ ва don’t have to барои набудани зарурат истифода мешавад.",
+      "examples": [
+        {
+          "x": "Y",
+          "y": "o"
+        },
+        {
+          "x": "Y",
+          "y": "o"
+        }
+      ],
+      "quiz": {
+        "q": "You ___ see a doctor if you feel unwell.",
+        "opts": [
+          "should",
+          "can’t",
+          "might not",
+          "would"
+        ],
+        "a": 0,
+        "why": "Should барои додани маслиҳат аст."
+      },
+      "examQuestions": [
+        {
+          "q": "You ___ wear a helmet here; it is a rule.",
+          "opts": [
+            "might",
+            "must",
+            "could",
+            "would"
+          ],
+          "a": 1,
+          "why": "Must ӯҳдадорӣ ё қоидаи ҳатмиро ифода мекунад."
+        },
+        {
+          "q": "You don’t have to come means ___.",
+          "opts": [
+            "you must come",
+            "you are forbidden",
+            "it is not necessary",
+            "you cannot come"
+          ],
+          "a": 2,
+          "why": "Don’t have to маънои зарурат надорад дорад."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-11",
+      "level": "B1",
+      "title": "First Conditional",
+      "desc": "Шарти якум",
+      "rule": "If + Present Simple, will + феъли асосӣ барои ҳолати воқеӣ ё эҳтимолии оянда истифода мешавад.",
+      "examples": [
+        {
+          "x": "I",
+          "y": "f"
+        },
+        {
+          "x": "I",
+          "y": "f"
+        }
+      ],
+      "quiz": {
+        "q": "If it rains, we ___ at home.",
+        "opts": [
+          "stay",
+          "stayed",
+          "will stay",
+          "would stay"
+        ],
+        "a": 2,
+        "why": "Дар қисми натиҷа will + феъли асосӣ меояд."
+      },
+      "examQuestions": [
+        {
+          "q": "If I finish, I ___ you.",
+          "opts": [
+            "call",
+            "called",
+            "will call",
+            "would call"
+          ],
+          "a": 2,
+          "why": "Ин шарти воқеии оянда аст: will call."
+        },
+        {
+          "q": "Complete: If you don’t hurry, you ___ the bus.",
+          "opts": [
+            "miss",
+            "missed",
+            "will miss",
+            "would miss"
+          ],
+          "a": 2,
+          "why": "Натиҷаи эҳтимолии оянда бо will сохта мешавад."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-12",
+      "level": "B1",
+      "title": "Relative clauses",
+      "desc": "Ҷумлаҳои пайвандаки муайянкунанда",
+      "rule": "Who барои одам, which барои ашё ё ҳайвон, that барои одам ё ашё ва whose барои моликият истифода мешаванд.",
+      "examples": [
+        {
+          "x": "A",
+          "y": " "
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "A doctor is someone ___ treats sick people.",
+        "opts": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "a": 1,
+        "why": "Who барои одам истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "The book ___ I bought is interesting.",
+          "opts": [
+            "who",
+            "where",
+            "that",
+            "whose"
+          ],
+          "a": 2,
+          "why": "That метавонад ашёро дар relative clause муайян кунад."
+        },
+        {
+          "q": "That is the boy ___ mother is a pilot.",
+          "opts": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "a": 2,
+          "why": "Whose моликиятро нишон медиҳад."
+        }
+      ]
+    },
+    {
+      "id": "en-b2-01",
+      "level": "B2",
+      "title": "Passive Voice",
+      "desc": "Сохти маҷҳул",
+      "rule": "Дар Passive Voice диққат ба амал ё объекти амал равона мешавад: be + past participle. Замони be мувофиқи ҷумла тағйир меёбад.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "E",
+          "y": "n"
+        }
+      ],
+      "quiz": {
+        "q": "The letter ___ yesterday.",
+        "opts": [
+          "sent",
+          "was sent",
+          "is send",
+          "has sending"
+        ],
+        "a": 1,
+        "why": "Past Simple Passive: was + past participle."
+      },
+      "examQuestions": [
+        {
+          "q": "English ___ in many countries.",
+          "opts": [
+            "speaks",
+            "is spoken",
+            "is speaking",
+            "spoken"
+          ],
+          "a": 1,
+          "why": "Present Simple Passive: is + past participle."
+        },
+        {
+          "q": "The bridge is being built means ___.",
+          "opts": [
+            "the bridge builds",
+            "workers are building the bridge",
+            "the bridge built itself",
+            "the bridge was built last year"
+          ],
+          "a": 1,
+          "why": "Is being built шакли давомдори маҷҳул аст."
+        }
+      ]
+    },
+    {
+      "id": "en-b2-02",
+      "level": "B2",
+      "title": "Second Conditional",
+      "desc": "Шарти дуюм",
+      "rule": "If + Past Simple, would + verb барои ҳолати хаёлӣ ё камэҳтимоли ҳозира ва оянда истифода мешавад. Бо I аксар вақт were меояд.",
+      "examples": [
+        {
+          "x": "I",
+          "y": "f"
+        },
+        {
+          "x": "I",
+          "y": "f"
+        }
+      ],
+      "quiz": {
+        "q": "If I ___ rich, I would travel.",
+        "opts": [
+          "am",
+          "was being",
+          "were",
+          "will be"
+        ],
+        "a": 2,
+        "why": "Дар шарти дуюм шакли were маъмул аст."
+      },
+      "examQuestions": [
+        {
+          "q": "If she had more time, she ___ French.",
+          "opts": [
+            "learns",
+            "will learn",
+            "would learn",
+            "learned"
+          ],
+          "a": 2,
+          "why": "Натиҷаи шарти дуюм бо would + verb сохта мешавад."
+        },
+        {
+          "q": "Choose the correct advice phrase.",
+          "opts": [
+            "If I am you",
+            "If I were you",
+            "If I will be you",
+            "If I have you"
+          ],
+          "a": 1,
+          "why": "Ибораи дуруст If I were you аст."
+        }
+      ]
+    },
+    {
+      "id": "en-b2-03",
+      "level": "B2",
+      "title": "Reported Speech",
+      "desc": "Нақли ғайримустақим",
+      "rule": "Ҳангоми гузариш аз сухани мустақим ба reported speech, агар феъли гузориш дар гузашта бошад, замон одатан як қадам ба гузашта мегузарад.",
+      "examples": [
+        {
+          "x": "“",
+          "y": "I"
+        },
+        {
+          "x": "“",
+          "y": "I"
+        }
+      ],
+      "quiz": {
+        "q": "“I am tired,” he said. → He said he ___ tired.",
+        "opts": [
+          "is",
+          "was",
+          "has been",
+          "will be"
+        ],
+        "a": 1,
+        "why": "Present Simple дар нақли гузашта одатан ба Past Simple мегузарад."
+      },
+      "examQuestions": [
+        {
+          "q": "“I will help,” she said. → She said she ___ help.",
+          "opts": [
+            "will",
+            "would",
+            "can",
+            "has"
+          ],
+          "a": 1,
+          "why": "Will дар reported speech одатан would мешавад."
+        },
+        {
+          "q": "“I have finished,” he said. → He said he ___ finished.",
+          "opts": [
+            "has",
+            "had",
+            "will have",
+            "is"
+          ],
+          "a": 1,
+          "why": "Present Perfect одатан ба Past Perfect мегузарад."
+        }
+      ]
+    },
+    {
+      "id": "en-b2-04",
+      "level": "B2",
+      "title": "Past Perfect",
+      "desc": "Замони гузаштаи пеш аз гузашта",
+      "rule": "Had + past participle барои амале истифода мешавад, ки пеш аз амали дигари гузашта анҷом ёфта буд.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "S",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "By the time we arrived, the train ___.",
+        "opts": [
+          "left",
+          "has left",
+          "had left",
+          "was leave"
+        ],
+        "a": 2,
+        "why": "Амали рафтани қатор пештар анҷом ёфта буд: had left."
+      },
+      "examQuestions": [
+        {
+          "q": "She ___ dinner before the guests came.",
+          "opts": [
+            "cooked",
+            "had cooked",
+            "has cooked",
+            "cooks"
+          ],
+          "a": 1,
+          "why": "Амали аввал бо Past Perfect ифода мешавад."
+        },
+        {
+          "q": "Past participle of “write” is ___.",
+          "opts": [
+            "wrote",
+            "written",
+            "writing",
+            "writes"
+          ],
+          "a": 1,
+          "why": "Шакли сеюми write — written аст."
+        }
+      ]
+    },
+    {
+      "id": "en-b2-05",
+      "level": "B2",
+      "title": "Future Continuous and Future Perfect",
+      "desc": "Замони ояндаи давомдор ва анҷомёфта",
+      "rule": "Will be + verb-ing амали дар вақти муайяни оянда давомдоштаро нишон медиҳад. Will have + past participle анҷом то муҳлати ояндаро нишон медиҳад.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "B",
+          "y": "y"
+        }
+      ],
+      "quiz": {
+        "q": "This time tomorrow, I ___ to London.",
+        "opts": [
+          "fly",
+          "will be flying",
+          "will have fly",
+          "flew"
+        ],
+        "a": 1,
+        "why": "Дар вақти муайяни оянда амал идома хоҳад дошт."
+      },
+      "examQuestions": [
+        {
+          "q": "By Friday, I ___ the report.",
+          "opts": [
+            "will finish",
+            "will have finished",
+            "am finishing",
+            "finished"
+          ],
+          "a": 1,
+          "why": "By Friday анҷом то муҳлатро нишон медиҳад."
+        },
+        {
+          "q": "Choose the Future Continuous form.",
+          "opts": [
+            "will be studying",
+            "will have studied",
+            "studied",
+            "have studied"
+          ],
+          "a": 0,
+          "why": "Шакли Future Continuous will be + verb-ing аст."
+        }
+      ]
+    },
+    {
+      "id": "en-b2-06",
+      "level": "B2",
+      "title": "Third Conditional",
+      "desc": "Шарти сеюм",
+      "rule": "If + Past Perfect, would have + past participle барои тасаввури натиҷаи дигар дар гузашта истифода мешавад.",
+      "examples": [
+        {
+          "x": "I",
+          "y": "f"
+        },
+        {
+          "x": "I",
+          "y": "f"
+        }
+      ],
+      "quiz": {
+        "q": "If I had studied, I ___ the exam.",
+        "opts": [
+          "will pass",
+          "would pass",
+          "would have passed",
+          "passed"
+        ],
+        "a": 2,
+        "why": "Натиҷаи шарти сеюм would have + past participle аст."
+      },
+      "examQuestions": [
+        {
+          "q": "If he had left earlier, he ___ the train.",
+          "opts": [
+            "would catch",
+            "would have caught",
+            "will catch",
+            "caught"
+          ],
+          "a": 1,
+          "why": "Ҳар ду қисми ҷумла ба ҳолати хаёлии гузашта ишора мекунанд."
+        },
+        {
+          "q": "Which structure begins a third conditional if-clause?",
+          "opts": [
+            "If + Present Simple",
+            "If + Past Perfect",
+            "If + will",
+            "If + infinitive"
+          ],
+          "a": 1,
+          "why": "Қисми if бо Past Perfect сохта мешавад."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-01",
+      "level": "C1",
+      "title": "Mixed Conditionals",
+      "desc": "Шартҳои омехта",
+      "rule": "Mixed conditionals замони шарти if ва натиҷаро омехта мекунанд, масалан шарти гузашта бо натиҷаи ҳозира.",
+      "examples": [
+        {
+          "x": "I",
+          "y": "f"
+        },
+        {
+          "x": "I",
+          "y": "f"
+        }
+      ],
+      "quiz": {
+        "q": "If I had taken that job, I ___ in London now.",
+        "opts": [
+          "will live",
+          "would live",
+          "would have lived",
+          "live"
+        ],
+        "a": 1,
+        "why": "Шарти гузашта метавонад натиҷаи ҳозира дошта бошад: would live."
+      },
+      "examQuestions": [
+        {
+          "q": "If he were more organised, he ___ the deadline yesterday.",
+          "opts": [
+            "would not miss",
+            "will not miss",
+            "would not have missed",
+            "did not miss"
+          ],
+          "a": 2,
+          "why": "Сифати ҳозира бо натиҷаи гузашта омехта шудааст."
+        },
+        {
+          "q": "Which sentence is a mixed conditional?",
+          "opts": [
+            "If it rains, we will stay.",
+            "If I had slept earlier, I would feel better now.",
+            "If I were rich, I would travel.",
+            "If she calls, tell me."
+          ],
+          "a": 1,
+          "why": "Шарти гузашта ва натиҷаи ҳозира дар як ҷумла омадаанд."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-02",
+      "level": "C1",
+      "title": "Inversion after negative adverbials",
+      "desc": "Ҷойивазкунии феъл баъди зарфҳои манфӣ",
+      "rule": "Дар услуби расмӣ, пас аз Never, Rarely, Seldom, Not only ва Only then ёвари феъл пеш аз мубтадо меояд.",
+      "examples": [
+        {
+          "x": "N",
+          "y": "e"
+        },
+        {
+          "x": "R",
+          "y": "a"
+        }
+      ],
+      "quiz": {
+        "q": "Never ___ such a beautiful place.",
+        "opts": [
+          "I have seen",
+          "have I seen",
+          "I saw",
+          "did I have seen"
+        ],
+        "a": 1,
+        "why": "Баъди Never inversion меояд: have I seen."
+      },
+      "examQuestions": [
+        {
+          "q": "Rarely ___ late for work.",
+          "opts": [
+            "she is",
+            "is she",
+            "she does",
+            "does she be"
+          ],
+          "a": 1,
+          "why": "Баъди Rarely феъли ёвар пеш аз мубтадо меояд."
+        },
+        {
+          "q": "Not only ___ the prize, but he also broke the record.",
+          "opts": [
+            "he won",
+            "did he win",
+            "he did won",
+            "won he did"
+          ],
+          "a": 1,
+          "why": "Not only дар аввали ҷумла inversion талаб мекунад."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-03",
+      "level": "C1",
+      "title": "Cleft sentences",
+      "desc": "Ҷумлаҳои ҷудокунандаи таъкид",
+      "rule": "It-cleft ва wh-cleft барои таъкид кардани як қисми ҷумла истифода мешаванд: It was X who…; What I need is…",
+      "examples": [
+        {
+          "x": "I",
+          "y": "t"
+        },
+        {
+          "x": "W",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "It was John ___ broke the window.",
+        "opts": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "a": 1,
+        "why": "Who шахсеро таъкид мекунад."
+      },
+      "examQuestions": [
+        {
+          "q": "___ I need is a little more time.",
+          "opts": [
+            "Where",
+            "What",
+            "Who",
+            "When"
+          ],
+          "a": 1,
+          "why": "What I need is сохти wh-cleft аст."
+        },
+        {
+          "q": "Choose the cleft sentence.",
+          "opts": [
+            "Sara solved it.",
+            "It was Sara who solved it.",
+            "Sara it solved was.",
+            "Who Sara solved it."
+          ],
+          "a": 1,
+          "why": "It was Sara who… қисми муҳимро таъкид мекунад."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-04",
+      "level": "C1",
+      "title": "Participle clauses",
+      "desc": "Ҷумлаҳои фишурда бо participle",
+      "rule": "Participle clauses бо present ё past participle сохта шуда, маълумоти иловагиро кӯтоҳ мекунанд. Having + past participle одатан амали пештар анҷомёфтаро нишон медиҳад.",
+      "examples": [
+        {
+          "x": "H",
+          "y": "a"
+        },
+        {
+          "x": "W",
+          "y": "a"
+        }
+      ],
+      "quiz": {
+        "q": "___ the report, she sent it to her manager.",
+        "opts": [
+          "Finish",
+          "Having finished",
+          "Has finished",
+          "To finishing"
+        ],
+        "a": 1,
+        "why": "Having finished амали пеш аз фиристодан анҷомёфтаро нишон медиҳад."
+      },
+      "examQuestions": [
+        {
+          "q": "___ down the street, I met an old friend.",
+          "opts": [
+            "Walk",
+            "Walking",
+            "Walked have",
+            "To walked"
+          ],
+          "a": 1,
+          "why": "Walking шакли present participle барои амали ҳамзамон аст."
+        },
+        {
+          "q": "The documents ___ yesterday are on the desk.",
+          "opts": [
+            "signing",
+            "signed",
+            "sign",
+            "were sign"
+          ],
+          "a": 1,
+          "why": "Signed ҳамчун past participle documents-ро муайян мекунад."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-05",
+      "level": "C1",
+      "title": "Modal perfect forms",
+      "desc": "Феълҳои модалӣ бо perfect",
+      "rule": "Modal + have + past participle барои тахмин, пушаймонӣ ё интиқоди марбут ба гузашта истифода мешавад: must have, may have, should have, can’t have.",
+      "examples": [
+        {
+          "x": "Y",
+          "y": "o"
+        },
+        {
+          "x": "S",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "You ___ have told me earlier.",
+        "opts": [
+          "should",
+          "should have",
+          "should to",
+          "have should"
+        ],
+        "a": 1,
+        "why": "Should have + past participle барои танқид ё пушаймонӣ аст."
+      },
+      "examQuestions": [
+        {
+          "q": "She is not here. She ___ have missed the bus.",
+          "opts": [
+            "may",
+            "must to",
+            "can",
+            "should to"
+          ],
+          "a": 0,
+          "why": "May have барои эҳтимоли гузашта истифода мешавад."
+        },
+        {
+          "q": "He ___ have seen us; he was abroad.",
+          "opts": [
+            "must",
+            "can’t",
+            "should",
+            "will"
+          ],
+          "a": 1,
+          "why": "Can’t have имконнопазир будани амалро дар гузашта нишон медиҳад."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-06",
+      "level": "C1",
+      "title": "Subjunctive in formal English",
+      "desc": "Subjunctive дар англисии расмӣ",
+      "rule": "Пас аз феълҳо ва ибораҳои талаб, пешниҳод ё зарурат дар услуби расмӣ шакли асосии феъл истифода мешавад: suggest that he be…",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "I",
+          "y": "t"
+        }
+      ],
+      "quiz": {
+        "q": "They recommended that he ___ present.",
+        "opts": [
+          "is",
+          "be",
+          "was",
+          "being"
+        ],
+        "a": 1,
+        "why": "Дар subjunctive расмӣ шакли асосии be истифода мешавад."
+      },
+      "examQuestions": [
+        {
+          "q": "It is essential that she ___ on time.",
+          "opts": [
+            "arrives",
+            "arrive",
+            "arrived",
+            "arriving"
+          ],
+          "a": 1,
+          "why": "Пас аз essential that шакли асосии arrive меояд."
+        },
+        {
+          "q": "Choose the formal subjunctive sentence.",
+          "opts": [
+            "They demand that he is here.",
+            "They demand that he be here.",
+            "They demand he was here.",
+            "They demand that he being here."
+          ],
+          "a": 1,
+          "why": "Шакли расмии subjunctive: that he be here."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-01",
+      "level": "C2",
+      "title": "Ellipsis and substitution",
+      "desc": "Кӯтоҳкунӣ ва ҷонишинсозӣ",
+      "rule": "Ellipsis калимаҳои аз контекст фаҳморо ҳазф мекунад. So, do, one ва that метавонанд сохтор ё ибораи пешинаро иваз кунанд.",
+      "examples": [
+        {
+          "x": "I",
+          "y": " "
+        },
+        {
+          "x": "I",
+          "y": " "
+        }
+      ],
+      "quiz": {
+        "q": "I enjoyed the film, and so ___ my sister.",
+        "opts": [
+          "does",
+          "did",
+          "has",
+          "was"
+        ],
+        "a": 1,
+        "why": "Дар гузашта so did my sister сохтори такроршавандаро иваз мекунад."
+      },
+      "examQuestions": [
+        {
+          "q": "I can swim, and my brother can ___ .",
+          "opts": [
+            "too",
+            "also does",
+            "so",
+            "either"
+          ],
+          "a": 0,
+          "why": "Can too барои ифодаи мувофиқат истифода мешавад."
+        },
+        {
+          "q": "Choose the correct substitute: “I prefer the blue ___.”",
+          "opts": [
+            "one",
+            "oneself",
+            "that one it",
+            "do"
+          ],
+          "a": 0,
+          "why": "One исми такроршавандаро иваз мекунад."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-02",
+      "level": "C2",
+      "title": "Nominalisation",
+      "desc": "Табдили феъл ё сифат ба исм",
+      "rule": "Nominalisation маънои амал ё сифатро бо исм ифода мекунад: decide → decision, expand → expansion, fail → failure. Ин услуб дар навишти расмӣ ва академӣ маъмул аст.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "What is the noun form of “decide”?",
+        "opts": [
+          "decisive",
+          "decision",
+          "decidingly",
+          "decided"
+        ],
+        "a": 1,
+        "why": "Decision исми аз decide сохташуда аст."
+      },
+      "examQuestions": [
+        {
+          "q": "What is the noun form of “expand”?",
+          "opts": [
+            "expansion",
+            "expansive",
+            "expanding",
+            "expanded"
+          ],
+          "a": 0,
+          "why": "Expansion шакли исмии expand аст."
+        },
+        {
+          "q": "Choose the nominalised phrase.",
+          "opts": [
+            "They failed to comply.",
+            "Their failure to comply.",
+            "They are failing.",
+            "They comply badly."
+          ],
+          "a": 1,
+          "why": "Failure амалро ба шакли исмӣ ифода мекунад."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-03",
+      "level": "C2",
+      "title": "Advanced discourse markers",
+      "desc": "Пайвандакҳои мураккаби матн",
+      "rule": "Nevertheless, notwithstanding, consequently, moreover ва conversely муносибати мантиқии фикрҳоро дар матни мураккаб нишон медиҳанд.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "___ the evidence was limited, the study was carefully conducted.",
+        "opts": [
+          "Although",
+          "Because of",
+          "Despite of",
+          "Therefore"
+        ],
+        "a": 0,
+        "why": "Although пеш аз ҷумлаи пурра меояд ва зиддиятро нишон медиҳад."
+      },
+      "examQuestions": [
+        {
+          "q": "The result was unexpected; ___, it was reliable.",
+          "opts": [
+            "nevertheless",
+            "because",
+            "for instance",
+            "similarly"
+          ],
+          "a": 0,
+          "why": "Nevertheless натиҷаи ғайричашмдоштро бо нуқтаи муқобил мепайвандад."
+        },
+        {
+          "q": "The road was closed; ___, we took another route.",
+          "opts": [
+            "consequently",
+            "whereas",
+            "although",
+            "meanwhile"
+          ],
+          "a": 0,
+          "why": "Consequently натиҷаи мантиқиро нишон медиҳад."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-04",
+      "level": "C2",
+      "title": "Fronting and emphasis",
+      "desc": "Ҷойивазкунии унсур барои таъкид",
+      "rule": "Fronting гузоштани унсур дар аввали ҷумла барои таъкид ё услуб аст. Баъзе сохторҳои таъкид inversion талаб мекунанд.",
+      "examples": [
+        {
+          "x": "O",
+          "y": "n"
+        },
+        {
+          "x": "S",
+          "y": "u"
+        }
+      ],
+      "quiz": {
+        "q": "___ did I realise how serious it was.",
+        "opts": [
+          "Only then",
+          "Because",
+          "Usually",
+          "Even if"
+        ],
+        "a": 0,
+        "why": "Only then дар аввал inversion-ро талаб мекунад: did I realise."
+      },
+      "examQuestions": [
+        {
+          "q": "Choose the correct emphatic structure.",
+          "opts": [
+            "Such was the impact that it changed policy.",
+            "Such the impact was it changed.",
+            "The impact such was that changed.",
+            "It was such impact did change."
+          ],
+          "a": 0,
+          "why": "Such was the impact… сохти таъкидии дуруст аст."
+        },
+        {
+          "q": "Which sentence uses fronting?",
+          "opts": [
+            "I had never seen such a view.",
+            "Such a view I had never seen.",
+            "I see a view.",
+            "A view was seen by me."
+          ],
+          "a": 1,
+          "why": "Объекти Such a view барои таъкид ба аввал оварда шудааст."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-05",
+      "level": "C2",
+      "title": "Complex prepositional phrases",
+      "desc": "Ибораҳои мураккаби пешояндӣ",
+      "rule": "Ибораҳои in response to, with regard to, by virtue of, in accordance with ва on behalf of муносибати расмиро дақиқ ифода мекунанд.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "W",
+          "y": "i"
+        }
+      ],
+      "quiz": {
+        "q": "The policy was introduced ___ response to public feedback.",
+        "opts": [
+          "at",
+          "in",
+          "on",
+          "by"
+        ],
+        "a": 1,
+        "why": "Ибораи устувор in response to мебошад."
+      },
+      "examQuestions": [
+        {
+          "q": "___ regard to your question, we will reply soon.",
+          "opts": [
+            "With",
+            "At",
+            "By",
+            "For"
+          ],
+          "a": 0,
+          "why": "Ибораи дуруст with regard to аст."
+        },
+        {
+          "q": "The decision was made ___ accordance with the rules.",
+          "opts": [
+            "in",
+            "on",
+            "at",
+            "from"
+          ],
+          "a": 0,
+          "why": "Ибораи дуруст in accordance with аст."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-06",
+      "level": "C2",
+      "title": "Hedging in academic English",
+      "desc": "Забони эҳтиёткорона дар навишти илмӣ",
+      "rule": "Hedging бо may, might, could, appears to, tends to ва seems to даъвои илмиро эҳтиёткорона баён мекунад, на ҳамчун ҳақиқати қатъӣ.",
+      "examples": [
+        {
+          "x": "T",
+          "y": "h"
+        },
+        {
+          "x": "T",
+          "y": "h"
+        }
+      ],
+      "quiz": {
+        "q": "The findings ___ suggest a possible link.",
+        "opts": [
+          "must",
+          "may",
+          "do",
+          "are"
+        ],
+        "a": 1,
+        "why": "May сатҳи номуайяниро нишон медиҳад."
+      },
+      "examQuestions": [
+        {
+          "q": "Which phrase is the most cautious?",
+          "opts": [
+            "This proves that...",
+            "It appears that...",
+            "It is certainly true that...",
+            "There is no doubt that..."
+          ],
+          "a": 1,
+          "why": "It appears that даъворо эҳтиёткорона баён мекунад."
+        },
+        {
+          "q": "The data ___ to indicate a gradual change.",
+          "opts": [
+            "seem",
+            "proves",
+            "is certainly",
+            "must have"
+          ],
+          "a": 0,
+          "why": "Seem to indicate шакли эҳтиёткоронаи хулосабарорӣ аст."
+        }
+      ]
+    }
+  ],
+  "ru": [
+    {
+      "id": "ru-a1-01",
+      "level": "A0",
+      "title": "Личные местоимения",
+      "desc": "Ман, ту, ӯ ва дигар ҷонишинҳо",
+      "rule": "Я — ман; ты — ту; он — ӯ (мард); она — ӯ (зан); оно — он; мы — мо; вы — шумо; они — онҳо.",
+      "examples": [
+        {
+          "x": "Я студент.",
+          "y": "Ман донишҷӯ ҳастам."
+        },
+        {
+          "x": "Мы дома.",
+          "y": "Мо дар хона ҳастем."
+        }
+      ],
+      "quiz": {
+        "q": "Кадом ҷонишин маънои «мо»-ро дорад?",
+        "opts": [
+          "я",
+          "ты",
+          "мы",
+          "они"
+        ],
+        "a": 2,
+        "why": "Мы маънои «мо»-ро дорад."
+      }
+    },
+    {
+      "id": "ru-a1-02",
+      "level": "A1",
+      "title": "Род существительных",
+      "desc": "Ҷинси исмҳо",
+      "rule": "Бисёр исмҳои бо ҳамсадо анҷомёфта мардона, бо -а/-я занона ва бо -о/-е бетараф мебошанд. Истисноҳо вуҷуд доранд.",
+      "examples": [
+        {
+          "x": "стол — он",
+          "y": "миз — мардона"
+        },
+        {
+          "x": "книга — она",
+          "y": "китоб — занона"
+        },
+        {
+          "x": "окно — оно",
+          "y": "тиреза — бетараф"
+        }
+      ],
+      "quiz": {
+        "q": "Калимаи «книга» кадом ҷинс аст?",
+        "opts": [
+          "мужской",
+          "женский",
+          "средний",
+          "множественное"
+        ],
+        "a": 1,
+        "why": "Книга бо -а тамом шуда, ҷинси занона дорад."
+      }
+    },
+    {
+      "id": "ru-a1-03",
+      "level": "A1",
+      "title": "Настоящее время",
+      "desc": "Замони ҳозираи феъл",
+      "rule": "Феълҳо мувофиқи шахс ва шумора тасриф мешаванд: я читаю, ты читаешь, он читает.",
+      "examples": [
+        {
+          "x": "Я читаю книгу.",
+          "y": "Ман китоб мехонам."
+        },
+        {
+          "x": "Они работают.",
+          "y": "Онҳо кор мекунанд."
+        }
+      ],
+      "quiz": {
+        "q": "Я ___ по-русски.",
+        "opts": [
+          "говорю",
+          "говорит",
+          "говоришь",
+          "говорят"
+        ],
+        "a": 0,
+        "why": "Бо я шакли говорю истифода мешавад."
+      }
+    },
+    {
+      "id": "ru-a1-04",
+      "level": "A1",
+      "title": "Множественное число",
+      "desc": "Шакли ҷамъ",
+      "rule": "Бисёр исмҳо дар ҷамъ -ы ё -и мегиранд, аммо шаклҳои истисноӣ низ ҳастанд.",
+      "examples": [
+        {
+          "x": "книга — книги",
+          "y": "китоб — китобҳо"
+        },
+        {
+          "x": "стол — столы",
+          "y": "миз — мизҳо"
+        }
+      ],
+      "quiz": {
+        "q": "Ҷамъи «книга» кадом аст?",
+        "opts": [
+          "книги",
+          "книгы",
+          "книг",
+          "книги́"
+        ],
+        "a": 0,
+        "why": "Шакли дуруст книги мебошад."
+      }
+    },
+    {
+      "id": "ru-a2-05",
+      "level": "A2",
+      "title": "Шесть падежей",
+      "desc": "Шаш падежи забони русӣ",
+      "rule": "Именительный, родительный, дательный, винительный, творительный ва предложный. Саволи падежро муайян карда, шакли исмро интихоб кунед.",
+      "examples": [
+        {
+          "x": "Нет книги.",
+          "y": "Китоб нест."
+        },
+        {
+          "x": "Дать другу.",
+          "y": "Ба дӯст додан."
+        }
+      ],
+      "quiz": {
+        "q": "Дар ибораи «нет дома» кадом падеж истифода шудааст?",
+        "opts": [
+          "именительный",
+          "родительный",
+          "дательный",
+          "творительный"
+        ],
+        "a": 1,
+        "why": "Пас аз нет одатан родительный падеж меояд."
+      }
+    },
+    {
+      "id": "ru-a2-06",
+      "level": "A2",
+      "title": "Прошедшее время",
+      "desc": "Замони гузашта",
+      "rule": "Шакли гузашта одатан бо асоси феъл ва пасванд сохта мешавад: читал, читала, читало, читали.",
+      "examples": [
+        {
+          "x": "Он работал.",
+          "y": "Ӯ кор кард."
+        },
+        {
+          "x": "Она читала.",
+          "y": "Ӯ китоб мехонд."
+        }
+      ],
+      "quiz": {
+        "q": "Кадом шакл барои «она» дуруст аст?",
+        "opts": [
+          "читал",
+          "читала",
+          "читали",
+          "читать"
+        ],
+        "a": 1,
+        "why": "Барои ҷинси занона шакли читала аст."
+      }
+    },
+    {
+      "id": "ru-b1-07",
+      "level": "B1",
+      "title": "Виды глагола",
+      "desc": "Намуди нокомил ва комили феъл",
+      "rule": "Несовершенный вид ба ҷараён ё такрор ва совершенный вид ба натиҷа ё анҷоми амал диққат медиҳад.",
+      "examples": [
+        {
+          "x": "Я читал книгу.",
+          "y": "Ман китоб мехондам."
+        },
+        {
+          "x": "Я прочитал книгу.",
+          "y": "Ман китобро хонда тамом кардам."
+        }
+      ],
+      "quiz": {
+        "q": "Кадом феъл анҷоми амалро равшан нишон медиҳад?",
+        "opts": [
+          "читать",
+          "прочитать",
+          "читать каждый день",
+          "читал"
+        ],
+        "a": 1,
+        "why": "Прочитать амали анҷомёфтаро ифода мекунад."
+      }
+    }
+  ],
+  "zh": [
+    {
+      "id": "zh-a1-01",
+      "level": "A0",
+      "title": "Pinyin ва оҳангҳо",
+      "desc": "Асоси талаффузи забони чинӣ",
+      "rule": "Pinyin навишти овозии мандарин аст. Дар омӯзиши стандартӣ чор оҳанги асосӣ ва оҳанги сабук истифода мешаванд.",
+      "examples": [
+        {
+          "x": "mā 妈",
+          "y": "модар — оҳанги якум"
+        },
+        {
+          "x": "má 麻",
+          "y": "бангдона — оҳанги дуюм"
+        },
+        {
+          "x": "mǎ 马",
+          "y": "асп — оҳанги сеюм"
+        },
+        {
+          "x": "mà 骂",
+          "y": "сарзаниш кардан — оҳанги чорум"
+        }
+      ],
+      "quiz": {
+        "q": "Pinyin барои 妈 кадом аст?",
+        "opts": [
+          "mā",
+          "má",
+          "mǎ",
+          "mà"
+        ],
+        "a": 0,
+        "why": "妈 дар ин калима mā, бо оҳанги якум хонда мешавад."
+      }
+    },
+    {
+      "id": "zh-a1-02",
+      "level": "A1",
+      "title": "Сохтори ҷумлаи одӣ",
+      "desc": "Мубтадо + феъл + пуркунанда",
+      "rule": "Сохтори асосии ҷумлаи чинӣ аксар вақт Subject + Verb + Object мебошад.",
+      "examples": [
+        {
+          "x": "我喝水。Wǒ hē shuǐ.",
+          "y": "Ман об менӯшам."
+        },
+        {
+          "x": "他学习中文。Tā xuéxí Zhōngwén.",
+          "y": "Ӯ забони чиниро меомӯзад."
+        }
+      ],
+      "quiz": {
+        "q": "Тартиби маъмулии ҷумлаи одии чинӣ кадом аст?",
+        "opts": [
+          "Феъл + мубтадо + пуркунанда",
+          "Мубтадо + феъл + пуркунанда",
+          "Пуркунанда + феъл + мубтадо",
+          "Фақат феъл"
+        ],
+        "a": 1,
+        "why": "Тартиби асосии ҷумлаи чинӣ аксар вақт мубтадо + феъл + пуркунанда аст."
+      }
+    },
+    {
+      "id": "zh-a1-03",
+      "level": "A1",
+      "title": "是 (shì) — будан",
+      "desc": "Барои пайвастани мубтадо бо исм",
+      "rule": "是 барои баробар кардани ду исм истифода мешавад: 我是学生。 Аммо пеш аз сифат одатан 是 гузошта намешавад.",
+      "examples": [
+        {
+          "x": "我是学生。Wǒ shì xuésheng.",
+          "y": "Ман донишҷӯ ҳастам."
+        },
+        {
+          "x": "她是老师。Tā shì lǎoshī.",
+          "y": "Ӯ омӯзгор аст."
+        }
+      ],
+      "quiz": {
+        "q": "Ҷойи холиро пур кунед: 我___学生。",
+        "opts": [
+          "有",
+          "是",
+          "在",
+          "不"
+        ],
+        "a": 1,
+        "why": "是 дар ҷумлаи «Ман донишҷӯ ҳастам» пайвандгари исмӣ аст."
+      }
+    },
+    {
+      "id": "zh-a1-04",
+      "level": "A1",
+      "title": "不 (bù) ва 没 (méi)",
+      "desc": "Инкори феъл ва мавҷудият",
+      "rule": "不 барои одат, хоҳиш ё замони ғайри гузашта бисёр истифода мешавад. 没 барои надоштан ва рад кардани амали анҷомёфта истифода мешавад.",
+      "examples": [
+        {
+          "x": "我不喝咖啡。",
+          "y": "Ман қаҳва наменӯшам."
+        },
+        {
+          "x": "我没有钱。",
+          "y": "Ман пул надорам."
+        }
+      ],
+      "quiz": {
+        "q": "Кадом шакл маънои «пул надорам»-ро медиҳад?",
+        "opts": [
+          "我不钱",
+          "我没钱",
+          "我是钱",
+          "我在钱"
+        ],
+        "a": 1,
+        "why": "没有 / 没 барои надоштан истифода мешавад."
+      }
+    },
+    {
+      "id": "zh-a2-05",
+      "level": "A2",
+      "title": "量词 — калимаҳои ченак",
+      "desc": "Калимаҳои ченак пеш аз исм",
+      "rule": "Баъди рақам ва пеш аз бисёр исмҳо калимаи ченак меояд: 一个学生, 两本书.",
+      "examples": [
+        {
+          "x": "一个人",
+          "y": "як нафар одам"
+        },
+        {
+          "x": "两本书",
+          "y": "ду китоб"
+        }
+      ],
+      "quiz": {
+        "q": "Калимаи ченаки маъмул барои китоб кадом аст?",
+        "opts": [
+          "本",
+          "只",
+          "张",
+          "条"
+        ],
+        "a": 0,
+        "why": "本 барои китоб ва баъзе чизҳои баста истифода мешавад."
+      }
+    },
+    {
+      "id": "zh-a2-06",
+      "level": "A2",
+      "title": "了 (le) — тағйир ё анҷоми амал",
+      "desc": "Заррачаи грамматикӣ",
+      "rule": "了 метавонад анҷом ё тағйирёбии ҳолатро нишон диҳад. Маъно аз сохтор ва контекст вобаста аст.",
+      "examples": [
+        {
+          "x": "我吃了。",
+          "y": "Ман хӯрок хӯрдам."
+        },
+        {
+          "x": "下雨了。",
+          "y": "Борон сар шуд."
+        }
+      ],
+      "quiz": {
+        "q": "Дар ҷумлаи «我吃了» 了 чӣ нишон медиҳад?",
+        "opts": [
+          "Ҷамъ",
+          "Амали анҷомёфта",
+          "Ҷинс",
+          "Оянда"
+        ],
+        "a": 1,
+        "why": "Дар ин сохтор 了 анҷоми амалро нишон медиҳад."
+      }
+    },
+    {
+      "id": "zh-b1-07",
+      "level": "B1",
+      "title": "因为…所以…",
+      "desc": "Сабаб ва натиҷа",
+      "rule": "因为…所以… маънои «зеро… бинобар ин…»-ро медиҳад. Дар гуфтор баъзан яке аз қисмҳо партофта мешавад.",
+      "examples": [
+        {
+          "x": "因为下雨，所以我在家。",
+          "y": "Азбаски борон меборад, ман дар хона ҳастам."
+        },
+        {
+          "x": "因为很忙，所以没去。",
+          "y": "Азбаски хеле банд будам, нарафтам."
+        }
+      ],
+      "quiz": {
+        "q": "Кадом ҷуфт сабаб ва натиҷаро мепайвандад?",
+        "opts": [
+          "虽然…但是…",
+          "因为…所以…",
+          "不但…而且…",
+          "如果…就…"
+        ],
+        "a": 1,
+        "why": "因为…所以… сабаб ва натиҷаро мепайвандад."
+      }
+    }
+  ]
+}
